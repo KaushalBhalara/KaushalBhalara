@@ -1,5 +1,5 @@
 # 💫 About Me 👋
-Hi, I’m **Kaushal Bhalara** — Joint CTO, Scrum Master (PSM-I), and Mobile App Architect with 13+ years of experience in iOS, Android, and React Native development. I specialize in building scalable, high-performance mobile applications and leading agile teams to deliver impactful digital products.
+Hi, I’m **Kaushal Bhalara** — Joint CTO, Scrum Master (PSM-I), and Mobile App Architect with 13+ years of experience in iOS, Android, Flutter and React Native development. I specialize in building scalable, high-performance mobile applications and leading agile teams to deliver impactful digital products.
 
 ## 💼 Expertise
 - **📱 Mobile App Development:** iOS (Swift), Android (Kotlin), React Native, Flutter
